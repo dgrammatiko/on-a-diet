@@ -22,7 +22,7 @@
     "@rollup/plugin-node-resolve": "16.1.0",
     "@rollup/plugin-terser": "1.1.0",
     "rimraf": "6.1.6",
-    "rollup": "^4.45.0",
+    "rollup": "^5.0.0",
     "rollup-plugin-html-literals": "^2.0.0"
   }
 }
